@@ -82,7 +82,7 @@ public class AwsService {
             responseMessage = "Contact email sent to SecurePrints team.";
         } catch (Exception e) {
             responseCode = 409;
-            responseMessage = "Failed sending contact email to SecurePrints team.";
+            responseMessage = "Failed sending contact email to SecurePrints team :: " + e.getMessage();
         }
         return ApiStatus.builder()
                 .responseCode(responseCode)
